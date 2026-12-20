@@ -29,10 +29,6 @@
 		<sonatype.central.snapshotsUrl>https://central.sonatype.com/repository/maven-snapshots/</sonatype.central.snapshotsUrl>
 	</properties>
 
-	<repositoryOrigins>
-	  <origin>https://central.sonatype.com</origin>
-	</repositoryOrigins>
-
 	<dependencyManagement>
 		<dependencies>
 			<dependency>
